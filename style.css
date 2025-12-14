@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "one two three"
+    "one four five"
+    "six seven seven";
+  gap: 20px;
+}
+
+.item {
+  min-height: 220px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.item1 {
+  grid-area: one;
+  background: #9cdcd6;
+  color: #fff;
+}
+.item2 {
+  grid-area: two;
+  background-image: url("images/backpack.jpg");
+}
+.item3 {
+  grid-area: three;
+  background-image: url("images/girl_with_books.jpg");
+}
+.item4 {
+  grid-area: four;
+  background: #fff;
+  color: #9cdcd6;
+  border: 2px solid #9cdcd6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.item5 {
+  grid-area: five;
+  background-image: url("images/clock.jpg");
+}
+.item6 {
+  grid-area: six;
+  background-image: url("images/blonde-student-girl.jpg");
+}
+.item7 {
+  grid-area: seven;
+  background: #ff693e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.bg-img {
+  background-size: cover;
+  background-position: center;
+}
+
+.item1 h2 {
+  margin-bottom: 55px;
+  font-size: 45px;
+  font-weight: 500;
+}
+
+.item4 h3 {
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.item7 h4 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.btn {
+  align-self: flex-start;
+  margin-top: 20px;
+  padding: 15px 20px;
+  background: #fff;
+  color: #777;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "one"
+      "two"
+      "three"
+      "four"
+      "five"
+      "six"
+      "seven";
+  }
+}
